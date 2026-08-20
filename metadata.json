@@ -1,0 +1,6 @@
+{
+  "name": "PDF2LaTeX",
+  "description": "Transforma tus documentos PDF en código LaTeX profesional con herramientas inteligentes de traducción, parafraseo y adaptación de formatos académicos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
